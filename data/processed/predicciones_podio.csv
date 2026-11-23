@@ -918,3 +918,25 @@ Year,Round,Event,Date,Abbreviation,DriverId,TeamName,GridAdj,PosicionReal,PodioR
 2026,20,Brazilian Grand Prix,2026-11-08,CAM,rafael_camara,Haas F1 Team,11,20,0,0.027293,0.012475,20,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
 2026,20,Brazilian Grand Prix,2026-11-08,STR,stroll,Aston Martin,16,21,0,0.077029,0.035208,16,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
 2026,20,Brazilian Grand Prix,2026-11-08,BOT,bottas,Cadillac F1 Team,17,22,0,0.079793,0.036472,15,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,VER,max_verstappen,Red Bull,1,1,1,0.937672,0.421256,1,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,NOR,norris,McLaren,3,2,1,0.873232,0.392306,3,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,PIA,piastri,McLaren,17,3,1,0.42196,0.189569,7,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,ANT,antonelli,Mercedes,6,4,0,0.808525,0.363236,4,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,GAS,gasly,Alpine F1 Team,8,5,0,0.115367,0.051829,12,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,COL,colapinto,Alpine F1 Team,9,6,0,0.092062,0.04136,13,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,HAM,hamilton,Ferrari,11,7,0,0.26952,0.121084,10,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,SAI,sainz,Williams,20,8,0,0.022126,0.00994,18,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,RUS,russell,Mercedes,2,9,0,0.907815,0.407842,2,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,LEC,leclerc,Ferrari,10,10,0,0.435784,0.195779,6,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,HUL,hulkenberg,Audi,12,11,0,0.049981,0.022454,14,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,BOR,bortoleto,Audi,13,12,0,0.046097,0.020709,15,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,BEA,bearman,Haas F1 Team,22,13,0,0.147819,0.066409,11,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,LAW,lawson,RB F1 Team,7,14,0,0.350861,0.157627,9,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,HAD,hadjar,Red Bull,4,15,0,0.7083,0.318209,5,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,CAM,rafael_camara,Haas F1 Team,15,16,0,0.021447,0.009635,19,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,STR,stroll,Aston Martin,21,17,0,0.021447,0.009635,20,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,BOT,bottas,Cadillac F1 Team,19,18,0,0.022264,0.010002,16,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,ALO,alonso,Aston Martin,18,19,0,0.021447,0.009635,21,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,LIN,arvid_lindblad,RB F1 Team,5,20,0,0.360253,0.161846,8,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,PER,perez,Cadillac F1 Team,16,21,0,0.022264,0.010002,17,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,21,Las Vegas Grand Prix,2026-11-22,ALB,albon,Williams,14,22,0,0.021447,0.009635,22,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
