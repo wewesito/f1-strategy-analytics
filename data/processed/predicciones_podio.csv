@@ -940,3 +940,25 @@ Year,Round,Event,Date,Abbreviation,DriverId,TeamName,GridAdj,PosicionReal,PodioR
 2026,21,Las Vegas Grand Prix,2026-11-22,LIN,arvid_lindblad,RB F1 Team,5,20,0,0.360253,0.161846,8,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
 2026,21,Las Vegas Grand Prix,2026-11-22,PER,perez,Cadillac F1 Team,16,21,0,0.022264,0.010002,17,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
 2026,21,Las Vegas Grand Prix,2026-11-22,ALB,albon,Williams,14,22,0,0.021447,0.009635,22,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,ANT,antonelli,Mercedes,2,1,1,0.915214,0.323167,1,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,RUS,russell,Mercedes,1,2,1,0.908444,0.320776,2,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,PIA,piastri,McLaren,4,3,1,0.79009,0.278985,5,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,VER,max_verstappen,Red Bull,6,4,0,0.864739,0.305344,4,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,NOR,norris,McLaren,3,5,0,0.906932,0.320242,3,1,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,HAM,hamilton,Ferrari,9,6,0,0.60923,0.215122,8,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,LEC,leclerc,Ferrari,7,7,0,0.610864,0.215699,7,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,HAD,hadjar,Red Bull,5,8,0,0.621931,0.219607,6,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,LAW,lawson,RB F1 Team,10,9,0,0.456157,0.161071,9,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,BOR,bortoleto,Audi,13,10,0,0.191601,0.067655,12,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,BEA,bearman,Haas F1 Team,11,11,0,0.170531,0.060215,16,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,HUL,hulkenberg,Audi,15,12,0,0.186577,0.065881,13,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,COL,colapinto,Alpine F1 Team,14,13,0,0.178601,0.063065,15,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,GAS,gasly,Alpine F1 Team,12,14,0,0.184518,0.065154,14,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,SAI,sainz,Williams,16,15,0,0.233208,0.082347,11,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,CAM,rafael_camara,Haas F1 Team,18,16,0,0.060723,0.021442,19,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,ALB,albon,Williams,17,17,0,0.060017,0.021192,20,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,PER,perez,Cadillac F1 Team,22,18,0,0.062213,0.021968,17,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,BOT,bottas,Cadillac F1 Team,21,19,0,0.062213,0.021968,18,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,ALO,alonso,Aston Martin,19,20,0,0.060017,0.021192,21,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,STR,stroll,Aston Martin,20,21,0,0.060017,0.021192,22,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
+2026,22,Qatar Grand Prix,2026-11-29,LIN,arvid_lindblad,RB F1 Team,8,22,0,0.302214,0.106713,10,0,En vivo 2026 (modelo hasta 2025),Gradient Boosting
